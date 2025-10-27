@@ -22,6 +22,9 @@ public class CarService {
     }
 
     public List<Car> getCars(int count) {
+        if (count < 0) {
+            count = 0;
+        }
         if (count >=5) {
             return new ArrayList<>(cars);
         }

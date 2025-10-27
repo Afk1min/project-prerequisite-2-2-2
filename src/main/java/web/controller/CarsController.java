@@ -13,7 +13,7 @@ import web.service.CarService;
 
 @Controller
 @RequestMapping("/cars")
-class CarsController {
+public class CarsController {
 
     private final CarService carService;
 
